@@ -4,7 +4,7 @@ The following is a basic example, but for a **more secure** installation, you wi
 
 ## Example
 
-1. Make sure Python 3.4 or higher is installed on the system.
+1. Make sure a supported version of Python is installed on the system.
 
 ```sh
 python3 -V
