@@ -1,6 +1,6 @@
 ## Deploying with Docker
 
-weatherBot can easily be deployed using Docker.
+weatherBot can be deployed using Docker.
 
 ### weatherBot from Docker Hub
 
