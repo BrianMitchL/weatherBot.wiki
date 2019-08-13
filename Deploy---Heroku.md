@@ -1,5 +1,5 @@
 ## Deploying to [Heroku](https://www.heroku.com/)
-weatherBot can easily be deployed to Heroku. Install the heroku-toolbelt and run the following to get started:
+weatherBot can be deployed to Heroku. Install the heroku-toolbelt and run the following to get started:
 ```shell
 heroku login
 heroku create
